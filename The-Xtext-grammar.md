@@ -5,7 +5,8 @@ The openCypher grammar is provided as a antlr4 grammar. Although Xtext uses antl
 
 The Xtext grammar is - of course - heavily based on the provided antlr4 grammar but differs in several points:
 
-* The Xtext grammar allows it to specify the usage of whitespaces and comments for the entire grammar. As the result all whitespace / comment definitions have been removed from the individual clauses.
+### Whitespaces
+The Xtext grammar allows it to specify the usage of whitespaces and comments for the entire grammar. As the result all whitespace / comment definitions have been removed from the individual clauses.
 Example: 
 
         | Grammar | Clause |
