@@ -7,10 +7,9 @@ The Xtext grammar is - of course - heavily based on the provided antlr4 grammar 
 
 * The Xtext grammar allows it to specify the usage of whitespaces and comments for the entire grammar. As the result all whitespace / comment definitions have been removed from the individual clauses.
 Example: 
-
-| Grammar | Clause |
+<ul>| Grammar | Clause |
 | ------------- |-----:|
 | antlr4      | configurationOption : symbolicName ws '=' ws symbolicName ; |
-| Xtext       | `ConfigurationOption: key=SYMBOLIC_NAME '=' value=SYMBOLIC_NAME;` |
+| Xtext       | `ConfigurationOption: key=SYMBOLIC_NAME '=' value=SYMBOLIC_NAME;` |</ul>
 
 * The Xtext grammar allows it also to specify the case-insensitivity for the entire grammar. As the result all whitespace / comment definitions have been removed from the individual clauses. Setting the flag `ignoreCase = true` in the parser generator options makes it obsolete to specify the case-insensitivity for the individual keywords.
