@@ -7,6 +7,7 @@ The Xtext grammar is - of course - heavily based on the provided antlr4 grammar 
 
 * The Xtext grammar allows it to specify the usage of whitespaces and comments for the entire grammar. As the result all whitespace / comment definitions have been removed from the individual clauses.
 Example: 
+
 | Grammar | Clause |
 | ------------- |-----:|
 | antlr4      | configurationOption : symbolicName ws '=' ws symbolicName ; |
