@@ -3,11 +3,7 @@ The openCypher Xtext grammar is the corner stone of this openCypher implementati
 ## Xtext-mapping of the openCypher grammar 
 The openCypher grammar is provided as a antlr4 grammar. Although Xtext uses antlr internally, it is not possible to reuse the provided antl4r grammar as it is. Instead it is necessary to map the antlr4 grammar to an Xtext grammar, which fortunately is rather straight forward. The mapped Xtext grammar is located at
 
-`/src/org/slizaa/neo4j/opencypher/OpenCypher.xtext` 
-
-in the plugin 
-
-`slizaa-opencypher-xtext/plugins/org.slizaa.neo4j.opencypher`. 
+`plugins/org.slizaa.neo4j.opencypher/src/org/slizaa/neo4j/opencypher/OpenCypher.xtext`.
 
 It defines the grammar as well as the structure of the in-memory representation. The Xtext grammar is - of course - heavily based on the provided antlr4 grammar but differs in several points.
 
