@@ -9,7 +9,7 @@ Example:
 
 | Grammar | Clause |
 | ------------- | ------------- |
-| antlr4      | configurationOption : symbolicName ws '=' ws symbolicName ; |
+| antlr4      | `configurationOption : symbolicName ws '=' ws symbolicName ;` |
 | Xtext       | `ConfigurationOption: key=SYMBOLIC_NAME '=' value=SYMBOLIC_NAME;` |
 
 * The Xtext grammar allows it also to specify the case-insensitivity for the entire grammar. As the result all whitespace / comment definitions have been removed from the individual clauses. Setting the flag `ignoreCase = true` in the parser generator options makes it obsolete to specify the case-insensitivity for the individual keywords.
