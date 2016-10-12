@@ -5,9 +5,10 @@ The openCypher grammar is provided as a antlr4 grammar. Although Xtext uses antl
 
 #### Whitespaces
 The Xtext grammar allows it to specify the usage of whitespaces and comments for the entire grammar. As the result all whitespace / comment definitions have been removed from the individual clauses.
+
 Example: 
 
-| Grammar | Clause |
+| Grammar | :Clause |
 | ------------- | ------------- |
 | antlr4      | `configurationOption : symbolicName ws '=' ws symbolicName ;` |
 | Xtext       | `ConfigurationOption: key=SYMBOLIC_NAME '=' value=SYMBOLIC_NAME;` |
