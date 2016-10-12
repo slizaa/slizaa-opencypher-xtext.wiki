@@ -1,1 +1,0 @@
-The 'slizaa-opencypher-xtext' implementation is based on [XText](http://www.eclipse.org/Xtext/) and provides a cypher parser as well as editing support for Eclipse (XText also supports editing support for IntelliJ IDEA and web browsers, but that is out of the scope of this project). 
