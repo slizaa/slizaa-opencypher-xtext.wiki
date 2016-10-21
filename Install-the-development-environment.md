@@ -11,14 +11,14 @@ After installing and starting the installer, switch to "Advance mode..."
 On the product page, select **'Eclipse DSL Tools'** and click **'Next >'**
 <img src="https://github.com/slizaa/slizaa-opencypher-xtext/wiki/images/install_ide/installer-2.png" width="500" >
 
-## Step 3: Add the Slizaa-openCypher-Xtext project setup
+## Step 3: Add the project setup
 
 Add the following URL to the list of available Github project setups (you can do this by clicking on the green plus symbol in the upper right corner):
 `https://raw.githubusercontent.com/slizaa/slizaa-oomph/master/Slizaa-openCypher-Xtext.setup`  
 
 <img src="https://github.com/slizaa/slizaa-opencypher-xtext/wiki/images/install_ide/installer-3.png" width="500" >
 
-## Step 4:  Select the Slizaa-openCypher-Xtext project setup
+## Step 4:  Select the project setup
 
 <img src="https://github.com/slizaa/slizaa-opencypher-xtext/wiki/images/install_ide/installer-4.png" width="500" >
 
