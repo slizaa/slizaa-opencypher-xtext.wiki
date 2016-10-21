@@ -6,16 +6,24 @@ Download the latest eclipse installer here: https://wiki.eclipse.org/Eclipse_Ins
 
 ## Step 2:  
 
-<img src="https://github.com/slizaa/slizaa-opencypher-xtext/wiki/images/install_ide/installer-2.png" width="500" >
+<img src="https://github.com/slizaa/slizaa-opencypher-xtext/wiki/images/install_ide/installer-2.png" width="450" >
 
 ## Step 3:  
 
-<img src="https://github.com/slizaa/slizaa-opencypher-xtext/wiki/images/install_ide/installer-3.png" width="500" >
+<img src="https://github.com/slizaa/slizaa-opencypher-xtext/wiki/images/install_ide/installer-3.png" width="450" >
 
 ## Step 4:  
 
-<img src="https://github.com/slizaa/slizaa-opencypher-xtext/wiki/images/install_ide/installer-4.png" width="500" >
+<img src="https://github.com/slizaa/slizaa-opencypher-xtext/wiki/images/install_ide/installer-4.png" width="450" >
 
 ## Step 5:  
 
-<img src="https://github.com/slizaa/slizaa-opencypher-xtext/wiki/images/install_ide/installer-5.png" width="500" >
+<img src="https://github.com/slizaa/slizaa-opencypher-xtext/wiki/images/install_ide/installer-5.png" width="450" >
+
+## Step 6:  
+
+<img src="https://github.com/slizaa/slizaa-opencypher-xtext/wiki/images/install_ide/installer-6.png" width="450" >
+
+## Step 6:  
+
+<img src="https://github.com/slizaa/slizaa-opencypher-xtext/wiki/images/install_ide/installer-7.png" width="450" >
