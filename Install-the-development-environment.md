@@ -14,7 +14,7 @@ On the product page, select **'Eclipse DSL Tools'** and click **'Next >'**
 ## Step 3: Add the project setup
 
 Add the following URL to the list of available Github project setups (you can do this by clicking on the green plus symbol in the upper right corner):
-<a href="https://raw.githubusercontent.com/slizaa/slizaa-oomph/master/Slizaa-openCypher-Xtext.setup">`https://raw.githubusercontent.com/slizaa/slizaa-oomph/master/Slizaa-openCypher-Xtext.setup`</a>
+<a href="https://raw.githubusercontent.com/slizaa/slizaa-oomph/master/Slizaa-openCypher-Xtext.setup">`http://raw.githubusercontent.com/slizaa/slizaa-oomph/master/Slizaa-openCypher-Xtext.setup`</a>
 
 <img src="https://github.com/slizaa/slizaa-opencypher-xtext/wiki/images/install_ide/installer-3.png" width="500" >
 
