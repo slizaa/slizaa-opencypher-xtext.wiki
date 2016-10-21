@@ -8,7 +8,10 @@ Download the latest eclipse installer here: https://wiki.eclipse.org/Eclipse_Ins
 
 <img src="https://github.com/slizaa/slizaa-opencypher-xtext/wiki/images/install_ide/installer-2.png" width="500" >
 
-## Step 3:  
+## Step 3:
+
+Add the following URL to the list of available project setups:
+`https://raw.githubusercontent.com/slizaa/slizaa-oomph/master/Slizaa-openCypher-Xtext.setup`  
 
 <img src="https://github.com/slizaa/slizaa-opencypher-xtext/wiki/images/install_ide/installer-3.png" width="500" >
 
