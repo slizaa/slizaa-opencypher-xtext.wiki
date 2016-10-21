@@ -1,4 +1,4 @@
-The 'slizaa-opencypher-xtext' repository contains an implementation of the cypher query language based on the rasources profided by the [openCypher project](http://www.opencypher.org/). Cypher is a graph query language that allows for expressive and efficient querying of graph data. It lets you write graph queries by describing patterns in your data.
+The 'slizaa-opencypher-xtext' repository contains an implementation of the cypher query language based on the resources provided by the [openCypher project](http://www.opencypher.org/). Cypher is a graph query language that allows expressive and efficient querying of graph data. It lets you write graph queries by describing patterns in your data.
 
 [[images/home/example_1.png]]
 
