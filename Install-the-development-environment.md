@@ -4,7 +4,9 @@ Download the latest eclipse installer here: https://wiki.eclipse.org/Eclipse_Ins
 
 After installing and starting the installer, switch to "Advance mode..."
 
+<a href="https://github.com/slizaa/slizaa-opencypher-xtext/wiki/images/install_ide/installer-1.png">
 <img src="https://github.com/slizaa/slizaa-opencypher-xtext/wiki/images/install_ide/installer-1.png" width="500" >
+</a>
 
 ## Step 2: Select the product
 
